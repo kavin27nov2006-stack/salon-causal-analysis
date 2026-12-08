@@ -1,0 +1,10 @@
+{
+  "loyalty_true_att_service_revenue_per_visit_pct": 2.938,
+  "loyalty_true_att_among_identified_pct": 3.423,
+  "ab_true_retention_effect_among_reachable_pp": 3.875,
+  "launch_date": "2025-10-06",
+  "n_appointments": 244696,
+  "n_product_sales": 59887,
+  "n_experiment_clients": 13445,
+  "seed": 42
+}

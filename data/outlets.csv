@@ -1,0 +1,23 @@
+outlet_id,outlet_name,city,region,tier,n_chairs,loyalty_program,loyalty_launch_date
+O01,Glow RS Puram,Coimbatore,Coimbatore,premium,5,Y,2025-10-06
+O02,Glow Gandhipuram,Coimbatore,Coimbatore,premium,10,Y,2025-10-06
+O03,Glow Peelamedu,Coimbatore,Coimbatore,premium,9,Y,2025-10-06
+O04,Glow Saibaba Colony,Coimbatore,Coimbatore,premium,8,Y,2025-10-06
+O05,Glow Race Course,Coimbatore,Coimbatore,standard,8,Y,2025-10-06
+O06,Glow Singanallur,Coimbatore,Coimbatore,standard,11,Y,2025-10-06
+O07,Glow Vadavalli,Coimbatore,Coimbatore,standard,5,Y,2025-10-06
+O08,Glow Ukkadam,Coimbatore,Coimbatore,standard,9,Y,2025-10-06
+O09,Glow Town Hall,Coimbatore,Coimbatore,standard,6,Y,2025-10-06
+O10,Glow Kuniyamuthur,Coimbatore,Coimbatore,standard,5,Y,2025-10-06
+O11,Glow Saravanampatti,Coimbatore,Coimbatore,standard,8,Y,2025-10-06
+O12,Glow Thudiyalur,Coimbatore,Coimbatore,standard,11,Y,2025-10-06
+O13,Glow Tiruppur Kumaran Rd,Tiruppur,Tiruppur-Erode,premium,10,N,
+O14,Glow Tiruppur Avinashi,Tiruppur,Tiruppur-Erode,premium,10,N,
+O15,Glow Erode Brough Rd,Erode,Tiruppur-Erode,standard,10,N,
+O16,Glow Erode Perundurai Rd,Erode,Tiruppur-Erode,standard,10,N,
+O17,Glow Tiruppur Palladam,Tiruppur,Tiruppur-Erode,standard,8,N,
+O18,Glow Erode Surampatti,Erode,Tiruppur-Erode,standard,5,N,
+O19,Glow Tiruppur Anupparpalayam,Tiruppur,Tiruppur-Erode,standard,10,N,
+O20,Glow Erode Bhavani,Erode,Tiruppur-Erode,standard,8,N,
+O21,Glow Tiruppur Kangeyam,Tiruppur,Tiruppur-Erode,standard,8,N,
+O22,Glow Erode Chithode,Erode,Tiruppur-Erode,standard,7,N,
